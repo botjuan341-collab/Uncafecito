@@ -1,0 +1,85 @@
+[2026-07-31T18:11:20.980Z] === NUEVA EJECUCIÓN DE STICKER ===
+[2026-07-31T18:11:20.982Z] Mensaje recibido: {
+  "extendedTextMessage": {
+    "text": "sticker",
+    "previewType": "NONE",
+    "contextInfo": {
+      "stanzaId": "ACDDC22774BACE4D2109F40DDFA8C919",
+      "participant": "573227476120@s.whatsapp.net",
+      "quotedMessage": {
+        "videoMessage": {
+          "url": "https://mmg.whatsapp.net/v/t62.7161-24/540573468_1069538428929784_8173699674199758051_n.enc?ccb=11-4&oh=01_Q5Aa5AGvSz0GNHSfKBuSW5X56OV2hEsX5_-ffJN4cd-fcarllQ&oe=6A941663&_nc_sid=5e03e0",
+          "mimetype": "video/mp4",
+          "fileSha256": "i7gzTp8K59ZbcqmL/na22JwGUNW2FMcIYjbPvKOfQp4=",
+          "fileLength": "714668",
+          "seconds": 4,
+          "mediaKey": "hwQTSDgXBxXrsWUr3+elj/I2ywn0e1y5DWVcaRqqamI=",
+          "height": 640,
+          "width": 360,
+          "fileEncSha256": "vQDrx1ibKhXuggw2ZHabg4b/BUgkExPNjojGKvCcDSE=",
+          "directPath": "/v/t62.7161-24/540573468_1069538428929784_8173699674199758051_n.enc?ccb=11-4&oh=01_Q5Aa5AGvSz0GNHSfKBuSW5X56OV2hEsX5_-ffJN4cd-fcarllQ&oe=6A941663&_nc_sid=5e03e0",
+          "mediaKeyTimestamp": "1785510829",
+          "jpegThumbnail": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEABsbGxscGx4hIR4qLSgtKj04MzM4PV1CR0JHQl2NWGdYWGdYjX2Xe3N7l33gsJycsOD/2c7Z//////////////8BGxsbGxwbHiEhHiotKC0qPTgzMzg9XUJHQkdCXY1YZ1hYZ1iNfZd7c3uXfeCwnJyw4P/Zztn////////////////CABEIAEgAMwMBIgACEQEDEQH/xAAuAAADAQEAAAAAAAAAAAAAAAAAAQMEAgEAAwEBAAAAAAAAAAAAAAAAAAECAwT/2gAMAwEAAhADEAAAAMFOV04ty0I4F0zOAnfnptWvjvMZOgqoDFVayqTpnVEQkqGmUYOjkxa+eHJm1ZnQgGdchNJg0AAgGf/EACoQAAICAAQDCAMBAAAAAAAAAAECAAMRITEyBBJSEBMzQUJRcYEgIiNh/9oACAEBAAE/AEGLxyiHAoJz1dAnPV0CB00CywZaQyveJfu+olbvmBFUqDzCdXzLdFhle8S/f9TgVDOZxYAcgYTq+Zb6YZXvEuUlpVWR++OcYs55njKU5wZb6exPEEfdEOFIXDUxiDgAfMTix/Zs/aW+mGJ4glhAMFg7l3UZAYCE1111Fxmc47c5dvcyzRYdZX4gl2+IQeDsH+ziG5qaDMTkI+0Q6wEg46Qkk5ymxAtqN5id4poCE5g5dmJOp7C4PtCyzHHQfj//xAAdEQACAgIDAQAAAAAAAAAAAAABEQBBAxACEjAx/9oACAECAQE/AKnYNPdQY2XUOqnHIQCFB88VP//EABwRAAICAwEBAAAAAAAAAAAAAAECABADQUIgMf/aAAgBAwEBPwDqFRfUbKoJG4NV1GxhnDQ/a3R9f//Z",
+          "contextInfo": {
+            "pairedMediaType": "NOT_PAIRED_MEDIA"
+          },
+          "streamingSidecar": "CxLzgZ5H0k88MH0Aq+OnmnBCd3+ckc89TGsACuFA68jhdwv8KcNBLXt3ERzOq847T+wDfbvqhuyU20z7XW4gmdCMkvuGCRP4w1hZf4eI7iHKKIh3Yzve80bGC4ndYngde7jAQlygS1X+eIji+Yw="
+        }
+      }
+    },
+    "inviteLinkGroupTypeV2": "DEFAULT"
+  },
+  "messageContextInfo": {
+    "messageSecret": "RhurcnxmkD3v6uCGhEuydExq7Ra3rnnPvL1SuQGVHq0="
+  }
+}
+[2026-07-31T18:11:20.985Z] Contenedor detectado: Normal
+[2026-07-31T18:11:20.987Z] Tipo de contenido interno: videoMessage
+[2026-07-31T18:11:20.988Z] Iniciando descarga del multimedia con Baileys...
+[2026-07-31T18:11:21.777Z] Multimedia descargado con éxito. Tamaño: 714668 bytes
+[2026-07-31T18:11:21.782Z] Archivo temporal guardado en: C:\Users\juane\Desktop\bot\input_AC7E68C43AC284E33D7D6D89822B7A69.mp4
+[2026-07-31T18:11:21.783Z] Iniciando proceso con FFmpeg...
+[2026-07-31T18:11:21.800Z] [FFmpeg Comando]: ffmpeg -ss 0 -t 5 -i C:\Users\juane\Desktop\bot\input_AC7E68C43AC284E33D7D6D89822B7A69.mp4 -y -vcodec libwebp -pix_fmt yuva420p -vf scale=512:512:force_original_aspect_ratio=decrease,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=black@0.0,format=yuva420p,fps=12 -loop 0 -an -vsync 0 -preset default -compression_level 6 -q:v 28 -f webp C:\Users\juane\Desktop\bot\output_AC7E68C43AC284E33D7D6D89822B7A69.webp
+[2026-07-31T18:11:21.870Z] [FFmpeg Log]: ffmpeg version 6.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2023 the FFmpeg developers
+[2026-07-31T18:11:21.871Z] [FFmpeg Log]:   built with gcc 12.2.0 (Rev10, Built by MSYS2 project)
+[2026-07-31T18:11:21.874Z] [FFmpeg Log]:   configuration: --enable-gpl --enable-version3 --enable-static --pkg-config=pkgconf --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-ffnvcodec --enable-nvdec --enable-nvenc --enable-dxva2 --enable-d3d11va --enable-libvpl --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+[2026-07-31T18:11:21.876Z] [FFmpeg Log]:   libavutil      58. 29.100 / 58. 29.100
+[2026-07-31T18:11:21.878Z] [FFmpeg Log]:   libavcodec     60. 31.102 / 60. 31.102
+[2026-07-31T18:11:21.879Z] [FFmpeg Log]:   libavformat    60. 16.100 / 60. 16.100
+[2026-07-31T18:11:21.880Z] [FFmpeg Log]:   libavdevice    60.  3.100 / 60.  3.100
+[2026-07-31T18:11:21.881Z] [FFmpeg Log]:   libavfilter     9. 12.100 /  9. 12.100
+[2026-07-31T18:11:21.883Z] [FFmpeg Log]:   libswscale      7.  5.100 /  7.  5.100
+[2026-07-31T18:11:21.884Z] [FFmpeg Log]:   libswresample   4. 12.100 /  4. 12.100
+[2026-07-31T18:11:21.886Z] [FFmpeg Log]:   libpostproc    57.  3.100 / 57.  3.100
+[2026-07-31T18:11:21.887Z] [FFmpeg Log]: -vsync is deprecated. Use -fps_mode
+[2026-07-31T18:11:21.888Z] [FFmpeg Log]: Passing a number to -vsync is deprecated, use a string argument as described in the manual.
+[2026-07-31T18:11:21.927Z] [FFmpeg Log]: Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'C:\Users\juane\Desktop\bot\input_AC7E68C43AC284E33D7D6D89822B7A69.mp4':
+[2026-07-31T18:11:21.928Z] [FFmpeg Log]:   Metadata:
+[2026-07-31T18:11:21.931Z] [FFmpeg Log]:     major_brand     : isom
+[2026-07-31T18:11:21.933Z] [FFmpeg Log]:     minor_version   : 512
+[2026-07-31T18:11:21.934Z] [FFmpeg Log]:     compatible_brands: isomiso2avc1mp41
+[2026-07-31T18:11:21.935Z] [FFmpeg Log]:     encoder         : Lavf60.16.100
+[2026-07-31T18:11:21.937Z] [FFmpeg Log]:   Duration: 00:00:04.80, start: 0.000000, bitrate: 1191 kb/s
+[2026-07-31T18:11:21.938Z] [FFmpeg Log]:   Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 360x640 [SAR 2984:2385 DAR 373:530], 1056 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+[2026-07-31T18:11:21.939Z] [FFmpeg Log]:     Metadata:
+[2026-07-31T18:11:21.940Z] [FFmpeg Log]:       handler_name    : VideoHandler
+[2026-07-31T18:11:21.941Z] [FFmpeg Log]:       vendor_id       : [0][0][0][0]
+[2026-07-31T18:11:21.942Z] [FFmpeg Log]:       encoder         : Lavc60.31.102 libx264
+[2026-07-31T18:11:21.943Z] [FFmpeg Log]:   Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 125 kb/s (default)
+[2026-07-31T18:11:21.945Z] [FFmpeg Log]:     Metadata:
+[2026-07-31T18:11:21.946Z] [FFmpeg Log]:       handler_name    : Mainconcept MP4 Sound Media Handler
+[2026-07-31T18:11:21.947Z] [FFmpeg Log]:       vendor_id       : [0][0][0][0]
+[2026-07-31T18:11:21.956Z] [FFmpeg Log]: Stream mapping:
+[2026-07-31T18:11:21.957Z] [FFmpeg Log]:   Stream #0:0 -> #0:0 (h264 (native) -> webp (libwebp))
+[2026-07-31T18:11:21.959Z] [FFmpeg Log]: Press [q] to stop, [?] for help
+[2026-07-31T18:11:22.025Z] [FFmpeg Log]: Output #0, webp, to 'C:\Users\juane\Desktop\bot\output_AC7E68C43AC284E33D7D6D89822B7A69.webp':
+[2026-07-31T18:11:22.026Z] [FFmpeg Log]:   Metadata:
+[2026-07-31T18:11:22.029Z] [FFmpeg Log]:     major_brand     : isom
+[2026-07-31T18:11:22.031Z] [FFmpeg Log]:     minor_version   : 512
+[2026-07-31T18:11:22.033Z] [FFmpeg Log]:     compatible_brands: isomiso2avc1mp41
+[2026-07-31T18:11:22.035Z] [FFmpeg Log]:     encoder         : Lavf60.16.100
+[2026-07-31T18:11:22.036Z] [FFmpeg Log]:   Stream #0:0(und): Video: webp, yuva420p(tv, bt470bg/unknown/unknown, progressive), 512x512 [SAR 2984:2385 DAR 2984:2385], q=2-31, 200 kb/s, 12 fps, 1k tbn (default)
+[2026-07-31T18:11:22.038Z] [FFmpeg Log]:     Metadata:
+[2026-07-31T18:11:22.040Z] [FFmpeg Log]:       handler_name    : VideoHandler
+[2026-07-31T18:11:22.041Z] [FFmpeg Log]:       vendor_id       : [0][0][0][0]
+[2026-07-31T18:11:22.043Z] [FFmpeg Log]:       encoder         : Lavc60.31.102 libwebp
